@@ -60,6 +60,12 @@
     "color": "#c2410c"
   },
   {
+    "key": "c_mxe3c6pb",
+    "label": "ירקות",
+    "emoji": "🥦",
+    "color": "#0d9488"
+  },
+  {
     "key": "eggs_dairy",
     "label": "פשטידות",
     "emoji": "🥧",
@@ -82,11 +88,5 @@
     "label": "עוגות וקינוחים",
     "emoji": "🍰",
     "color": "#db2777"
-  },
-  {
-    "key": "c_mxe3c6pb",
-    "label": "ירקות",
-    "emoji": "🥦",
-    "color": "#0d9488"
   }
 ]
