@@ -891,27 +891,6 @@
     "s": "מתכונים ללחם עם אופה לחם שמרית מציגה: מתכונים ללחם להכנה עם אופה לחם. מתכון ללחם\n\n 1. basic / בסיסי\n 2. french / צרפתי\n 3. wholewheat / חיטה מלאה\n 4. quick / מהיר\n 5. sweet / מתוק\n 6. fastbake i / מהיר i\n 7. fastbake ii / מהיר ii\n 8. dough / בצק\n 9. jam / ריבה\n 10. cake / עוגה\n 11. sandwich / סנדוויץ’\n 12. extra – תוכנית “תוספת אפייה” (extra bake)"
   },
   {
-    "id": 44,
-    "title": "מרק פטריות",
-    "date": "10/20/25",
-    "cat": "soups",
-    "cats": [
-      "soups",
-      "veggies"
-    ],
-    "src": {
-      "type": "facebook",
-      "label": "סרטון פייסבוק",
-      "icon": "🎬"
-    },
-    "urls": [
-      "https://www.facebook.com/reel/1358904565798967/?sfnsn=wa&mibextid=6AJuK9"
-    ],
-    "imgs": [],
-    "html": "<p>מרק פטריות. להחליף את הקוטב בכוס של קוקוס</p>",
-    "s": "מרק פטריות מרק פטריות. להחליף את הקוטב בכוס של קוקוס"
-  },
-  {
     "id": 45,
     "title": "באן בשר מפורק",
     "date": "10/22/25",
